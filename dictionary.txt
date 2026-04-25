@@ -1,0 +1,9 @@
+algorithm
+alignment
+allocate
+alpha
+application
+apply
+apple
+banana
+band
